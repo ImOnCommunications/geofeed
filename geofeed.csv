@@ -45,7 +45,7 @@ prefix,country,region,city,zip
 207.191.204.0/23,US,US-IA,Dubuque,52001
 207.191.212.0/23,US,US-IA,Iowa City,52240
 209.252.168.0/21,US,US-IA,Cedar Rapids,52404
-209.252.168.0/22,US,US-IA,Marshalltown,50158
+209.252.170.0/23,US,US-IA,Marshalltown,50158
 2605:3f80::/28,US,US-IA,Cedar Rapids,52404
 2605:3f80::/32,US,US-IA,Cedar Rapids,52404
 2605:3f84:2100::/40,US,US-IA,Iowa City,52240
